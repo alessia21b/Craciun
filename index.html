@@ -89,7 +89,7 @@ label,.lbl{display:block;text-align:left;font-weight:800;margin:0 0 6px}
     </form>
 
     <section class="card" id="done" hidden tabindex="-1">
-      <h2>Avem intalnire! ❤️</h2>
+      <h2>It's a date NAS ❤️</h2>
       <p id="summary"></p>
     </section>
   </div>
@@ -175,7 +175,7 @@ $("form").onsubmit = async e => {
     if (!r.ok || String(j.success) !== "true") throw new Error(j.message || "Eroare " + r.status);
     $("form").hidden = true;
     $("done").hidden = false;
-    $("summary").textContent = "Ne vedem " + data + ", la " + loc + ". Iubita ta a fost anuntata!";
+    $("summary").textContent = "Ne vedem " + data + ", la " + loc + ". Am primit alegerea ta pe email!";
     $("done").focus();
     burst();
   } catch (err) {
